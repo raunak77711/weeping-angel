@@ -1,0 +1,19 @@
+{
+  "problem": "disaster",
+  "arm": "plain",
+  "phase": "plan",
+  "model": "sonnet",
+  "date": "2027-01-01",
+  "seconds": 205,
+  "ended": "success",
+  "costUsd": 0.386395,
+  "turns": 13,
+  "tokens": {
+    "input": 12,
+    "cacheRead": 230854,
+    "cacheWrite": 32704,
+    "output": 20871
+  },
+  "denials": 0,
+  "planWords": 6420
+}

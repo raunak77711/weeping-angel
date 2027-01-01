@@ -1,0 +1,12 @@
+# Used by the optional "database" MCP server. The connection string comes from
+# the DATABASE_URL environment variable, never from this file.
+# Read-only here is a guardrail: also connect with a least-privilege account.
+[[sources]]
+id = "app"
+dsn = "${DATABASE_URL}"
+
+[[tools]]
+name = "execute_sql"
+source = "app"
+readonly = true
+max_rows = 200

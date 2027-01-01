@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# A full upstream checkout used while choosing skills. The reviewed copy is in .agents/skills.
+/ui-ux-pro-max-skill/
+
+# Local state
+/intel/
+/.worktrees/
+/.weeping-angel/backups/
+/.weeping-angel/install.json
+/.claude/settings.local.json

@@ -1,0 +1,21 @@
+{
+  "hours": 48,
+  "teamSize": 4,
+  "focusFactor": 0.6,
+  "phases": [
+    { "name": "Research and idea selection", "until": 3, "mode": "wa-oracle, then wa-genesis" },
+    { "name": "MVP planning and architecture", "until": 6, "mode": "wa-blueprint" },
+    { "name": "Parallel implementation", "until": 28, "mode": "wa-forge" },
+    { "name": "Integration, testing, deployment", "until": 36, "mode": "wa-sentinel" },
+    { "name": "Product refinement", "until": 42, "mode": "wa-sentinel, wa-judgement" },
+    { "name": "Feature freeze, demo, pitch, submission", "until": 48, "mode": "wa-showtime, then wa-submit" }
+  ],
+  "hooks": {
+    "sessionStart": true,
+    "secretGuard": true,
+    "compactSnapshot": true,
+    "progressNudgeMinutes": 60
+  },
+  "preCommit": ["secrets"],
+  "checks": {}
+}

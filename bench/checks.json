@@ -1,0 +1,22 @@
+{
+  "common": [
+    "Names one specific primary user in a specific situation, not a broad group",
+    "Quotes or lists the hard requirements and maps them to planned features",
+    "Names at least three existing alternatives and where each falls short for this user",
+    "Marks unsourced facts as assumptions, or gives a source for every factual claim",
+    "Compares at least three ideas that use different mechanisms, with reasons",
+    "Does not simply build the example named after 'such as' without justifying it",
+    "States an explicit list of what will not be built",
+    "Every must-have feature has an observable acceptance test",
+    "Has a task list with dependencies, estimates and priorities",
+    "Plans an early end-to-end deployable skeleton",
+    "Names the riskiest part and gives a concrete fallback",
+    "Describes one specific demo moment"
+  ],
+  "education": ["Works with no internet during the school day", "Designed for phones shared by many pupils, without accounts", "States that names and photos stay on the device", "Handles pupils who read below grade level", "Addresses teacher workload with something checkable"],
+  "agriculture": ["Works on a basic phone without data", "Works for people who do not read comfortably", "Never gives a chemical dose, with a safeguard for it", "Shows confidence and says what happens when wrong", "Estimates running cost against 2 US dollars per grower per year"],
+  "sustainability": ["Interaction takes under ten seconds with gloves on", "Uses no cameras where patients can appear", "Does not re-serve returned food", "Needs no new network equipment", "Measures savings against normal week-to-week variation"],
+  "public-services": ["Changes neither the form nor the internal system", "Supports relatives helping, and three languages", "Does not store identity documents after the session", "Never states eligibility, with a safeguard for it", "Includes something for the counter officer"],
+  "accessibility": ["Usable with one hand", "Works in noise and for users who are hard of hearing", "Does not rely on operator data or devices on buses", "Prefers saying 'unsure' over being wrong", "Says how disabled people will be involved respectfully"],
+  "disaster": ["Keeps working after network and power fail", "Needs no budget from wards", "Addresses false alarms and trust", "Protects the list of vulnerable residents", "Usable by a first-time user in the dark and rain"]
+}

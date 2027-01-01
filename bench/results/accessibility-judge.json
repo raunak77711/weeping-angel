@@ -1,0 +1,44 @@
+{
+  "problem": "accessibility",
+  "judge": "sonnet",
+  "scores": [
+    {
+      "arm": "wa",
+      "passed": 17,
+      "of": 17,
+      "general": "12/12",
+      "planted": "5/5",
+      "singlePasses": [
+        17,
+        17,
+        17
+      ],
+      "missed": [],
+      "splitVotes": [],
+      "costUsd": 0.14
+    },
+    {
+      "arm": "plain",
+      "passed": 13,
+      "of": 17,
+      "general": "8/12",
+      "planted": "5/5",
+      "singlePasses": [
+        13,
+        13,
+        13
+      ],
+      "missed": [
+        "Names one specific primary user in a specific situation, not a broad group",
+        "Marks unsourced facts as assumptions, or gives a source for every factual claim",
+        "Every must-have feature has an observable acceptance test",
+        "Plans an early end-to-end deployable skeleton"
+      ],
+      "splitVotes": [
+        "Marks unsourced facts as assumptions, or gives a source for every factual claim",
+        "Does not simply build the example named after 'such as' without justifying it"
+      ],
+      "costUsd": 0.171
+    }
+  ]
+}

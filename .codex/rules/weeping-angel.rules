@@ -1,0 +1,24 @@
+# Commands that leave the machine or destroy work need a human.
+# These rules only add restrictions. None of them allow anything.
+
+prefix_rule(
+    pattern = ["git", "push", ["--force", "-f"]],
+    decision = "forbidden",
+    justification = "Force pushing can delete a teammate's work. Ask a human to do it.",
+    match = ["git push --force", "git push -f origin main"],
+    not_match = ["git push origin main"],
+)
+
+prefix_rule(
+    pattern = ["git", "push"],
+    decision = "prompt",
+    justification = "Pushing publishes work outside this machine.",
+    match = ["git push origin main"],
+)
+
+prefix_rule(
+    pattern = [["npm", "pnpm", "yarn"], "publish"],
+    decision = "prompt",
+    justification = "Publishing a package is public and hard to undo.",
+    match = ["npm publish"],
+)

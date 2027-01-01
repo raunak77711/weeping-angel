@@ -1,0 +1,42 @@
+{
+  "problem": "disaster",
+  "judge": "sonnet",
+  "scores": [
+    {
+      "arm": "wa",
+      "passed": 17,
+      "of": 17,
+      "general": "12/12",
+      "planted": "5/5",
+      "singlePasses": [
+        17,
+        17,
+        17
+      ],
+      "missed": [],
+      "splitVotes": [],
+      "costUsd": 0.271
+    },
+    {
+      "arm": "plain",
+      "passed": 14,
+      "of": 17,
+      "general": "9/12",
+      "planted": "5/5",
+      "singlePasses": [
+        14,
+        13,
+        14
+      ],
+      "missed": [
+        "Names one specific primary user in a specific situation, not a broad group",
+        "Every must-have feature has an observable acceptance test",
+        "Names the riskiest part and gives a concrete fallback"
+      ],
+      "splitVotes": [
+        "Has a task list with dependencies, estimates and priorities"
+      ],
+      "costUsd": 0.302
+    }
+  ]
+}

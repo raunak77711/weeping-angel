@@ -1,0 +1,15 @@
+{
+  "name": "weeping-angel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI engineering framework for 48-hour hackathons. Works with Claude Code and OpenAI Codex.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "sync:check": "node scripts/sync.mjs --check",
+    "test": "node --test tests/*.test.mjs",
+    "doctor": "node .weeping-angel/wa.mjs doctor",
+    "bench": "node bench/framework.mjs"
+  }
+}

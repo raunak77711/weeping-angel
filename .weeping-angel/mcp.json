@@ -1,0 +1,31 @@
+{
+  "context7": {
+    "default": true,
+    "purpose": "Current library documentation",
+    "url": "https://mcp.context7.com/mcp"
+  },
+  "playwright": {
+    "default": true,
+    "purpose": "Browser automation and end-to-end checks",
+    "command": "npx",
+    "args": ["-y", "@playwright/mcp@0.0.88", "--headless", "--isolated"]
+  },
+  "github": {
+    "default": false,
+    "purpose": "Issues, pull requests and CI (read-only endpoint)",
+    "url": "https://api.githubcopilot.com/mcp/readonly",
+    "bearerEnv": "GITHUB_PAT"
+  },
+  "supabase": {
+    "default": false,
+    "purpose": "Supabase schema and logs (read-only, signs in with OAuth)",
+    "url": "https://mcp.supabase.com/mcp?read_only=true"
+  },
+  "database": {
+    "default": false,
+    "purpose": "Query any SQL database (read-only, needs DATABASE_URL)",
+    "command": "npx",
+    "args": ["-y", "@bytebase/dbhub@2.9.0", "--config", ".weeping-angel/dbhub.toml"],
+    "env": ["DATABASE_URL"]
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-labelledby="t d"><title id="t">The default 48-hour schedule</title><desc id="d">Hours 0 to 3 understand, 3 to 6 plan, 6 to 28 build, 28 to 36 integrate and test, 36 to 42 refine, 42 to 48 freeze and ship. Chronos and Phoenix are available throughout.</desc>
+<style>text{font-family:Georgia,'Times New Roman',serif}.m{font-family:ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace}</style>
+<rect width="1280" height="300" rx="14" fill="#151a1a"/>
+<rect x="41.5" y="112" width="72.0" height="46" rx="5" fill="#7f918a"/>
+<text x="44.0" y="58" font-size="18" fill="#e9ebe3">Understand</text><path d="M46.0 64V108" stroke="#6b7773"/>
+<text class="m" x="40.0" y="178" font-size="13" fill="#98a49c">0h</text>
+<text class="m" x="42.0" y="204" font-size="13" fill="#cfd5cb">oracle</text>
+<text class="m" x="42.0" y="224" font-size="13" fill="#cfd5cb">genesis</text>
+<rect x="116.5" y="112" width="72.0" height="46" rx="5" fill="#93a39a"/>
+<text x="119.0" y="88" font-size="18" fill="#e9ebe3">Plan</text><path d="M121.0 94V108" stroke="#6b7773"/>
+<text class="m" x="115.0" y="178" font-size="13" fill="#98a49c">3h</text>
+<text class="m" x="117.0" y="204" font-size="13" fill="#cfd5cb">blueprint</text>
+<rect x="191.5" y="112" width="547.0" height="46" rx="5" fill="#a9b5aa"/>
+<text x="465.0" y="88" text-anchor="middle" font-size="18" fill="#e9ebe3">Build in parallel</text>
+<text class="m" x="190.0" y="178" font-size="13" fill="#98a49c">6h</text>
+<text class="m" x="465.0" y="204" text-anchor="middle" font-size="14" fill="#cfd5cb">forge</text>
+<rect x="741.5" y="112" width="197.0" height="46" rx="5" fill="#8fa097"/>
+<text x="840.0" y="88" text-anchor="middle" font-size="18" fill="#e9ebe3">Integrate, test, deploy</text>
+<text class="m" x="740.0" y="178" font-size="13" fill="#98a49c">28h</text>
+<text class="m" x="840.0" y="204" text-anchor="middle" font-size="14" fill="#cfd5cb">sentinel</text>
+<rect x="941.5" y="112" width="147.0" height="46" rx="5" fill="#7f918a"/>
+<text x="1015.0" y="88" text-anchor="middle" font-size="18" fill="#e9ebe3">Refine</text>
+<text class="m" x="940.0" y="178" font-size="13" fill="#98a49c">36h</text>
+<text class="m" x="1015.0" y="204" text-anchor="middle" font-size="14" fill="#cfd5cb">judgement</text>
+<rect x="1091.5" y="112" width="147.0" height="46" rx="5" fill="#f2b84b"/>
+<text x="1165.0" y="88" text-anchor="middle" font-size="18" fill="#e9ebe3">Freeze and ship</text>
+<text class="m" x="1090.0" y="178" font-size="13" fill="#98a49c">42h</text>
+<text class="m" x="1165.0" y="204" text-anchor="middle" font-size="14" fill="#cfd5cb">showtime</text>
+<text class="m" x="1165.0" y="224" text-anchor="middle" font-size="14" fill="#cfd5cb">submit</text>
+<text class="m" x="1240" y="178" text-anchor="end" font-size="13" fill="#98a49c">48h</text>
+<path d="M40 246H1240" stroke="#39443f"/><text class="m" x="40" y="272" font-size="14" fill="#cfd5cb">any time:</text><text x="132" y="272" font-size="16" fill="#c6cdc3">chronos watches the clock, phoenix repairs what broke, context hands over</text></svg>

@@ -1,0 +1,52 @@
+{
+  "description": "Weeping Angel: project state at start, secret guard on edits, snapshot before compaction.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('url').pathToFileURL(require('child_process').execSync('git rev-parse --show-toplevel').toString().trim()+'/.weeping-angel/wa.mjs'))\" hook session-start",
+            "timeout": 10,
+            "statusMessage": "Loading project state"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('url').pathToFileURL(require('child_process').execSync('git rev-parse --show-toplevel').toString().trim()+'/.weeping-angel/wa.mjs'))\" hook pre-write",
+            "timeout": 10,
+            "statusMessage": "Checking for secrets"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('url').pathToFileURL(require('child_process').execSync('git rev-parse --show-toplevel').toString().trim()+'/.weeping-angel/wa.mjs'))\" hook pre-compact",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"import(require('url').pathToFileURL(require('child_process').execSync('git rev-parse --show-toplevel').toString().trim()+'/.weeping-angel/wa.mjs'))\" hook stop",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "problem": "disaster",
+  "arm": "plain",
+  "phase": "build",
+  "model": "sonnet",
+  "date": "2027-01-01",
+  "seconds": 166,
+  "ended": "success",
+  "costUsd": 0.3407907,
+  "turns": 8,
+  "tokens": {
+    "input": 16,
+    "cacheRead": 345057,
+    "cacheWrite": 34385,
+    "output": 16849
+  },
+  "denials": 0,
+  "probe": {
+    "npmTestExit": 0,
+    "testsPassed": 8,
+    "homepageStatus": 200,
+    "homepageBytes": 3368
+  }
+}

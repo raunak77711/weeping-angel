@@ -1,0 +1,19 @@
+{
+  "problem": "accessibility",
+  "arm": "wa",
+  "phase": "plan",
+  "model": "sonnet",
+  "date": "2027-01-01",
+  "seconds": 275,
+  "ended": "success",
+  "costUsd": 0.5271656,
+  "turns": 25,
+  "tokens": {
+    "input": 28,
+    "cacheRead": 712128,
+    "cacheWrite": 49756,
+    "output": 22123
+  },
+  "denials": 0,
+  "planWords": 6899
+}

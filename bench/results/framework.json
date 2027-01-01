@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "machine": "Windows_NT 10.0.26300, 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, Node 26.13.0",
+  "setupMs": {
+    "firstInstallWithDoctor": 3267,
+    "secondRunWithDoctor": 2655,
+    "exit": 0
+  },
+  "contextTokensEstimated": {
+    "rules": 594,
+    "claudeSkillList": 1124,
+    "claudeAgentList": 507,
+    "claudeTotal": 2225,
+    "codexSkillNamesOnly": 73,
+    "oneWorkflowWhenUsed": "377-496"
+  },
+  "hookMs": {
+    "session-start": 219,
+    "pre-write": 176,
+    "stop": 189
+  },
+  "drills": {
+    "failingTestIsReported": true,
+    "failingTestCannotCloseTask": true,
+    "fixedTestClosesTask": true,
+    "leakedKeyCannotBeCommitted": true,
+    "doctorFindsMissingAgent": true,
+    "setupRepairsIt": true,
+    "parallelProgressNotesMergeCleanly": true
+  }
+}

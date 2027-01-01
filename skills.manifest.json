@@ -1,0 +1,95 @@
+{
+  "note": "sha256 covers the reviewed copy in .agents/skills, ignoring line endings and upstream test folders. scripts/sync.mjs fails when it changes.",
+  "thirdParty": {
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "path": "skills/frontend-design",
+      "license": "Apache-2.0",
+      "installByDefault": true,
+      "why": "Visual direction that avoids the generic AI look",
+      "sha256": "89a6e59de80320a32e8b4c597a329ef3c503f624a2e68874bb0475dfb66dbf4b"
+    },
+    "ui-ux-pro-max": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "path": ".claude/skills/ui-ux-pro-max",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "Searchable palettes, type pairings, charts and UX rules. Search needs Python",
+      "sha256": "0c900863895bc8adebbf8c68fa3e22f4f1e4a96f5350eda81c80e6850d1a66a1"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/web-design-guidelines",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "UI and accessibility review checklist, bundled offline",
+      "sha256": "1b705fed7c88985d38a3c8b7b1180b62214d5adb0433adadc43c5350b41ce7d9"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-best-practices",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "React and Next.js performance rules",
+      "sha256": "edfa8285df84c4160ef559027f21997b8ff897edb6499c9822d6cb872d3cb626"
+    },
+    "systematic-debugging": {
+      "source": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/systematic-debugging",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "Root-cause method used by wa-phoenix and wa-fixer",
+      "sha256": "db7c2c5a9bdef42dd159973bd6f6780f10d00df510632cfdbbe5f0fd565e0512"
+    },
+    "verification-before-completion": {
+      "source": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/verification-before-completion",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "Evidence before claims",
+      "sha256": "8db9529596f575a4ff8ec6de75206cd88a222b84d4e097fe16fa9a252d9f8e1c"
+    },
+    "postgres-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "commit": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "path": "skills/postgres-patterns",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "Schema, index and row-level security reference for wa-backend",
+      "sha256": "e6636ba41298c298360027463860b23298756f8966f1d6ffda3ac0fe89c12a37"
+    },
+    "e2e-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "commit": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "path": "skills/e2e-testing",
+      "license": "MIT",
+      "installByDefault": true,
+      "why": "Playwright test patterns for wa-tester",
+      "sha256": "e17a7b304d7334b3375617b7f6c33470e37c3df5ac6667fd714123e64fbd563c"
+    },
+    "vercel-composition-patterns": {
+      "source": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/composition-patterns",
+      "license": "MIT",
+      "installByDefault": false,
+      "why": "For component libraries; rarely worth it in 48 hours",
+      "sha256": "faf4624bb1bd92f63b78bea5fb2560674ad4bd57310209e8f33c096d68724b69"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "path": "skills/find-skills",
+      "license": "MIT",
+      "installByDefault": false,
+      "why": "Installs unreviewed skills; useful before an event, risky during one",
+      "sha256": "36148f630fcc748177c83c1f477dad08c41e37393f73b7814cc17f9f8c7f44a4"
+    }
+  }
+}
